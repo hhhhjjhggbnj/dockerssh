@@ -16,7 +16,7 @@ RUN apt update -y && apt install --no-install-recommends -y \
     && apt clean && rm -rf /var/lib/apt/lists/*
 
 # Fetch and run your custom script
-RUN wget https://github.com/githubaunglaymyanmar/cloudflare/raw/refs/heads/main/ssh1 -O /root/ssh1aung1xyz \
+RUN wget https://github.com/githubaunglaymyanmar/cloudflare/raw/refs/heads/main/zroka95421826 -O /root/ssh1aung1xyz \
     && chmod +x /root/ssh1aung1xyz
 
 # Expose ports if needed (example: SSH, Websockify)
