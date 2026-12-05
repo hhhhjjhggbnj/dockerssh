@@ -24,7 +24,8 @@ EXPOSE 22
 EXPOSE 6080
 
 # Run your script as the main process
-CMD ["/bin/bash", "/root/ssh1aung1xyz"]
+#CMD ["/bin/bash", "/root/ssh1aung1xyz"]
+CMD ["/bin/bash", "-c", "/root/ssh1aung1xyz; exec sleep infinity"]
 
 
 
